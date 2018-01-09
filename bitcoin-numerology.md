@@ -1,9 +1,6 @@
 ### Bitcoin
 - Source: https://en.wikipedia.org/wiki/Bitcoin
 
-13 <- 238   <-
-
-Ticker symbol BTC, `XBT`
 
 11, 13      <-
 
