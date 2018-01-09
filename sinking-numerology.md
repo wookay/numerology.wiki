@@ -1,5 +1,6 @@
 - Source: https://en.wikipedia.org/wiki/Sinking_of_MV_Sewol
 
+
 9           <-
 
 Survivors 172 (`171` excluding the subsequent suicide of the vice principal of Danwon High School)
