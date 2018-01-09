@@ -33,6 +33,6 @@ Bitcoin has been criticized for the amounts of electricity consumed by mining. A
 - Source: http://fortune.com/2017/12/07/bitcoin-value-surge/
 
 
-11, 9 (2+7)   <-
+11, 13, 9 (2+7)   <-
 
 Bitcoin listed at $`16,103` as of 11:45 a.m. in Bloomberg pricing that is a composite of exchanges. That takes the digital currency’s surge this year to more than 1,500 percent and its market capitalization to $`274` billion. Coinbase prices reached $19,697 as of 11:23 a.m. before falling to $`16,299` a half hour later.
