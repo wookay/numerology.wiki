@@ -6,6 +6,7 @@
 Ticker symbol BTC, `XBT`
 
 11, 13      <-
+
 Research produced by the University of Cambridge estimates that in 2017, there are `2.9` to `5.8` million unique users using a cryptocurrency wallet, most of them using bitcoin.
 
 
