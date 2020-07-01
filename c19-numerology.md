@@ -6,7 +6,7 @@
 
 13, 9 ->
 
-however a more recent[when?] review found the basic R0 (without control measures) to be higher at `3.28` and the median R0 to be `2.79`
+however a more recent review found the basic R0 (without control measures) to be higher at `3.28` and the median R0 to be `2.79`
 
 13, 9 ->
 
