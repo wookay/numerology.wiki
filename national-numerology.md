@@ -14,7 +14,7 @@ Also known by the English name National Foundation Day, this holiday celebrates 
 
 11 <-
 
- `3 4 5 6` = 1+8 => 9 + 2
+ `3 4 5 6` = 1+8 => 9 + `2`
 
 13 <-
 
